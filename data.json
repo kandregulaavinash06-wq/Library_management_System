@@ -1,0 +1,87 @@
+{
+    "books": [
+        {
+            "title": "Python Basics",
+            "author": "John",
+            "genre": "Programming",
+            "isbn": "101"
+        },
+        {
+            "title": "Data Structures and Algorithms",
+            "author": "Thomas Cormen",
+            "genre": "Computer Science",
+            "isbn": "102"
+        },
+        {
+            "title": "Clean Code",
+            "author": "Robert C. Martin",
+            "genre": "Software Engineering",
+            "isbn": "103"
+        },
+        {
+            "title": "Atomic Habits",
+            "author": "James Clear",
+            "genre": "Self Help",
+            "isbn": "104"
+        },
+        {
+            "title": "The Alchemist",
+            "author": "Paulo Coelho",
+            "genre": "Fiction",
+            "isbn": "105"
+        },
+        {
+            "title": "Deep Work",
+            "author": "Cal Newport",
+            "genre": "Productivity",
+            "isbn": "106"
+        },
+        {
+            "title": "Introduction to Algorithms",
+            "author": "Thomas Cormen",
+            "genre": "Computer Science",
+            "isbn": "107"
+        },
+        {
+            "title": "Harry Potter and the Sorcerer's Stone",
+            "author": "J.K. Rowling",
+            "genre": "Fantasy",
+            "isbn": "108"
+        },
+        {
+            "title": "The Psychology of Money",
+            "author": "Morgan Housel",
+            "genre": "Finance",
+            "isbn": "109"
+        },
+        {
+            "title": "Rich Dad Poor Dad",
+            "author": "Robert Kiyosaki",
+            "genre": "Finance",
+            "isbn": "110"
+        }
+    ],
+    "members": [
+        {
+            "name": "Avinash",
+            "email": "avinash@gmail.com"
+        },
+        {
+            "name": "Rahul",
+            "email": "rahul@gmail.com"
+        },
+        {
+            "name": "Sneha",
+            "email": "sneha@gmail.com"
+        },
+        {
+            "name": "Priya",
+            "email": "priya@gmail.com"
+        },
+        {
+            "name": "Arjun",
+            "email": "arjun@gmail.com"
+        }
+    ],
+    "loans": []
+}
